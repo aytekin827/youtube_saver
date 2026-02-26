@@ -1,0 +1,103 @@
+﻿#ytdl-download-button {
+  position: absolute;
+  z-index: 99999;
+  right: 16px;
+  top: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.9);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+#ytdl-download-button:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+#ytdl-download-modal {
+  position: fixed;
+  z-index: 100000;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#ytdl-download-modal .ytdl-card {
+  width: min(520px, 90vw);
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+#ytdl-download-modal h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+#ytdl-download-modal .ytdl-sub {
+  margin: 0 0 16px 0;
+  color: #cbd5f5;
+  font-size: 13px;
+}
+
+#ytdl-download-modal .ytdl-list {
+  display: grid;
+  gap: 8px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+#ytdl-download-modal .ytdl-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#ytdl-download-modal .ytdl-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#ytdl-download-modal .ytdl-muted {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+#ytdl-download-modal .ytdl-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+#ytdl-download-modal button {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+#ytdl-download-modal button.primary {
+  background: #2563eb;
+  border-color: #2563eb;
+}
