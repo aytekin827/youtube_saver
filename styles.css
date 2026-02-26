@@ -1,0 +1,114 @@
+/* styles.css */
+
+.ytdl-btn-container {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  margin-left: 8px;
+  margin-right: 8px;
+  z-index: 9999;
+}
+
+.ytdl-download-btn {
+  background-color: #f00; /* YouTube Red */
+  color: white;
+  border: none;
+  border-radius: 18px; /* Match standard YT pill shape */
+  padding: 0 16px;
+  height: 36px;
+  font-family: 'Roboto', 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.ytdl-download-btn:hover {
+  background-color: #cc0000;
+}
+
+.ytdl-download-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.ytdl-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 8px;
+  background-color: #212121; /* YT Dark theme typical background */
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 0;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  display: none;
+  flex-direction: column;
+}
+
+/* Show dropdown when class is added */
+.ytdl-dropdown.show {
+  display: flex;
+}
+
+.ytdl-dropdown-item {
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ytdl-dropdown-item:hover {
+  background-color: #383838;
+}
+
+.ytdl-quality-label {
+  font-weight: 500;
+}
+
+.ytdl-quality-size {
+  opacity: 0.7;
+  font-size: 11px;
+}
+
+/* Shorts-specific styling adjustments */
+.ytdl-shorts-btn-container {
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ytdl-shorts-btn {
+  background-color: #000000b3; /* Semi-transparent black matching other Shorts buttons */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.ytdl-shorts-btn:hover {
+  background-color: #000000e6;
+}
+
+.ytdl-shorts-btn svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}

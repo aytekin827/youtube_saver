@@ -1,18 +1,37 @@
-﻿{
-  "manifest_version": 3,
-  "name": "YouTube Downloader (Dev)",
-  "version": "0.1.0",
-  "description": "YouTube 영상/쇼츠 페이지에 다운로드 아이콘을 표시하는 개발용 확장",
-  "permissions": ["downloads", "activeTab"],
-  "host_permissions": ["https://www.youtube.com/*"],
-  "background": {
-    "service_worker": "background.js"
-  },
-  "content_scripts": [
-    {
-      "matches": ["https://www.youtube.com/*"],
-      "js": ["contentScript.js"],
-      "css": ["contentStyles.css"]
+{
+    "manifest_version": 3,
+    "name": "YT Downloader (Video & Shorts)",
+    "version": "1.0",
+    "description": "Download YouTube videos and shorts easily.",
+    "permissions": [
+        "downloads",
+        "scripting",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "*://*.youtube.com/*",
+        "*://*.googlevideo.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
     }
-  ]
 }
